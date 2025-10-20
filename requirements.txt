@@ -1,0 +1,5 @@
+Quart==0.19.4
+quart-cors==0.7.0
+yt-dlp==2024.4.9
+hypercorn==0.16.0
+
